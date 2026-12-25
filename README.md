@@ -1,2 +1,2 @@
 # Dance-mod-GD-
-My first mod (not gonna release because it's made by a ai)
+I actually don't know how to put it in geode, but I will try my best guys
