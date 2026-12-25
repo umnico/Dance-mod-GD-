@@ -1,4 +1,3 @@
-name: Build
 on: [push, workflow_dispatch]
 jobs:
   build:
@@ -8,3 +7,4 @@ jobs:
       - uses: geode-sdk/build-geode-mod@main
         with:
           target: Android64
+          combine: true
