@@ -1,0 +1,15 @@
+{
+    "geode": "6.1.0",
+    "gd": { "win": "2.2091", "android": "2.2091", "mac": "2.2091", "ios": "2.2091" },
+    "id": "voce.dance-mod",
+    "name": "Dance Mod",
+    "version": "v1.1.0",
+    "developer": "Voce",
+    "description": "Faz o seu icone dancar no modo plataforma.",
+    "settings": {
+        "enabled": { "type": "bool", "name": "Ativar danca", "default": true },
+        "style": { "type": "string", "name": "Danca", "default": "Alternar", "one-of": ["Alternar", "Balanco", "Pulo", "Giro", "Gelatina", "Moonwalk"] },
+        "bpm": { "type": "int", "name": "BPM", "default": 128, "min": 60, "max": 240 },
+        "intensity": { "type": "float", "name": "Intensidade", "default": 1.0, "min": 0.0, "max": 2.0 }
+    }
+}
